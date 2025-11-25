@@ -1,0 +1,56 @@
+flutter/ephemeral/
+
+# Visual Studio user-specific files.
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio build-related files.
+x64/
+x86/
+
+# Visual Studio cache files
+# files ending in .cache can be ignored
+*.[Cc]ache
+# but keep track of directories ending in .cache
+!*.[Cc]ache/
+
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub/
+build/
+flutter_*.png
+
+# IntelliJ/Android Studio
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Flutter specific
+.ios/
+.android/
+
+# MacOS/Linux/Windows
+.DS_Store
+*.log
+
+# Android Files that should be ignored
+android/.gradle/
+android/local.properties
+android/app/*.keystore
+android/key.properties
+
+# Web & Linux build
+web/.dart_tool/
+linux/.dart_tool/
+windows/.dart_tool/
+
+# Generated plugin registrant
+**/GeneratedPluginRegistrant.*
+
+# Coverage
+coverage/
